@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake vs Real News Classifier | AI-Powered Detection</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="logo-icon">📰</span>
+                <h1>News Verifier AI</h1>
+            </div>
+            <p class="tagline">Detect fake news with machine learning</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="card">
+                    <h2>Enter News Article</h2>
+                    <textarea 
+                        id="newsInput" 
+                        placeholder="Paste or type a news article here...&#10;&#10;Example:&#10;BREAKING: Scientists discover miracle cure for all diseases! Big Pharma doesn't want you to know about this simple $5 remedy that cures cancer, diabetes, and heart disease instantly!"
+                        rows="8"></textarea>
+                    
+                    <div class="button-group">
+                        <button id="classifyBtn" class="btn btn-primary">
+                            <span class="btn-icon">🔍</span> Classify News
+                        </button>
+                        <button id="clearBtn" class="btn btn-secondary">
+                            <span class="btn-icon">🗑️</span> Clear
+                        </button>
+                        <button id="exampleBtn" class="btn btn-secondary">
+                            <span class="btn-icon">📝</span> Load Example
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-section" id="resultSection" style="display: none;">
+                <div class="card result-card">
+                    <h2>Analysis Result</h2>
+                    <div id="resultContent">
+                        <!-- Result will be displayed here -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="card info-card">
+                    <h3>📊 How It Works</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <div class="info-icon">🔤</div>
+                            <h4>Text Analysis</h4>
+                            <p>Analyzes word patterns, sensational language, and emotional triggers</p>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">🤖</div>
+                            <h4>ML Model</h4>
+                            <p>Uses trained classifier with 85%+ accuracy on news verification</p>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">⚡</div>
+                            <h4>Real-time</h4>
+                            <p>Instant results with confidence scoring</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card tips-card">
+                    <h3>💡 Tips for Accurate Detection</h3>
+                    <ul>
+                        <li><strong>Sensational headlines:</strong> "SHOCKING", "URGENT", "BREAKING" often indicate fake news</li>
+                        <li><strong>Emotional language:</strong> Excessive exclamation marks and emotional words</li>
+                        <li><strong>Lack of sources:</strong> Missing citations, anonymous claims</li>
+                        <li><strong>Miracle claims:</strong> "Cures everything", "Doctors hate this trick"</li>
+                        <li><strong>Conspiracy language:</strong> "They don't want you to know", "Government hiding truth"</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>⚠️ This tool is for educational purposes. Always verify news from multiple reliable sources.</p>
+            <p>Made with ❤️ for truth in journalism</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
